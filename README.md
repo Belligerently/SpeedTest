@@ -53,3 +53,6 @@ tools/mkicon.py png out.png 256` for a big one).
 ## License
 
 GPL-3.0, like AuroraOS.
+
+<p align="center">Built with Aurora RS</p>
+<p align="center"><a href="https://github.com/Belligerently/aurora-rs"><img src="https://raw.githubusercontent.com/Belligerently/aurora-rs/main/assets/logo.png" width="320" alt="Aurora RS"></a></p>
