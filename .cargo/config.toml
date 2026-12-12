@@ -1,0 +1,6 @@
+# AuroraOS apps run on the 3DS's ARM9 (ARM946E-S, ARMv5TE).
+[build]
+target = "armv5te-unknown-linux-gnueabi"
+
+[target.armv5te-unknown-linux-gnueabi]
+rustflags = ["-C", "target-cpu=arm946e-s", "-C", "relocation-model=static"]

@@ -1,0 +1,19 @@
+[package]
+name = "speedtest"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+aurora = { git = "https://github.com/Belligerently/aurora-rs" }
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1
